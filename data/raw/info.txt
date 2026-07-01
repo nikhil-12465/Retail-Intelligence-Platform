@@ -1,0 +1,3 @@
+the csv files can be download from kaggle for raw data 
+
+-- first we have to change the file name according to the name i used because i used it according to my convinence
