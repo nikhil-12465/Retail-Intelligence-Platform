@@ -236,8 +236,8 @@ Retail-Intelligence-Platform/
 │   │   ├── product_dashboard.png
 │   │   └── operations_dashboard.png
 │
-├── eda/
-│   └── olist-e2e-analytics-pipeline.ipynb
+├── EDA/
+│   └── EDA_and_DataCleaning.ipynb
 │
 ├── etl/
 │   ├── create_dim_customer.py
