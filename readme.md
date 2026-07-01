@@ -226,7 +226,7 @@ Retail-Intelligence-Platform/
 │   ├── cleaned/
 │   └── warehouse/
 │
-├── docs/
+├── Docs/
 │   ├── images/
 │   │   ├── architecture.png
 │   │   ├── star_schema.png
@@ -287,7 +287,7 @@ The dataset consists of multiple relational tables that simulate a real-world re
 
 <p align="center">
 
-<img src="docs/images/ER_diagram.png" width="90%">
+<img src="Docs/images/ER_diagram.png" width="90%">
 
 </p>
 
@@ -373,7 +373,7 @@ A Star Schema was selected because it:
 
 <p align="center">
 
-<img src="docs/images/star_schema.png" width="90%">
+<img src="Docs/images/star_schema.png" width="90%">
 
 </p>
 
@@ -681,7 +681,7 @@ Each dashboard focuses on a different business domain, enabling users to monitor
 
 <p align="center">
 
-<img src="docs/images/executive_dashboard.png" width="100%">
+<img src="Docs/images/executive_dashboard.png" width="100%">
 
 </p>
 
@@ -734,7 +734,7 @@ This dashboard enables executives to monitor the overall business performance wi
 
 <p align="center">
 
-<img src="docs/images/sales_dashboard.png" width="100%">
+<img src="Docs/images/sales_dashboard.png" width="100%">
 
 </p>
 
@@ -786,7 +786,7 @@ Provides detailed sales insights to support revenue optimization and strategic p
 
 <p align="center">
 
-<img src="docs/images/customer_dashboard.png" width="100%">
+<img src="Docs/images/customer_dashboard.png" width="100%">
 
 </p>
 
@@ -838,7 +838,7 @@ Helps organizations improve customer engagement, optimize marketing strategies, 
 
 <p align="center">
 
-<img src="docs/images/product_dashboard.png" width="100%">
+<img src="Docs/images/product_dashboard.png" width="100%">
 
 </p>
 
@@ -890,7 +890,7 @@ Supports inventory planning, pricing strategies, logistics optimization, and pro
 
 <p align="center">
 
-<img src="docs/images/operations_dashboard.png" width="100%">
+<img src="Docs/images/operations_dashboard.png" width="100%">
 
 </p>
 
