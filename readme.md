@@ -373,7 +373,7 @@ A Star Schema was selected because it:
 
 <p align="center">
 
-<img src="Docs/images/star_schema.png" width="90%">
+<img src="Docs/images/Star_Schema.png" width="90%">
 
 </p>
 
